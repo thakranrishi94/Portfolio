@@ -1,6 +1,7 @@
-// pages/index.tsx
+"use client";
+
+// src/app/page.tsx
 import { useState, useEffect } from 'react';
-import Head from 'next/head';
 import Script from 'next/script';
 import Image from 'next/image';
 import {
@@ -146,11 +147,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <Head>
-        <title>Rishabh Rajput | Backend Developer</title>
-        <meta name="description" content="Backend Developer specializing in Node.js, Express, and Database technologies" />
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
 
       {/* Navigation */}
       <header className={`fixed w-full z-50 transition-all duration-300 ${isScrolling ? 'bg-white shadow-md py-3' : 'bg-transparent py-5'}`}>
@@ -681,17 +677,17 @@ export default function Home() {
       </footer>
 
       {/* Devnagri translation widget */}
-      <Script
-        id="dota_js"
-        src={process.env.NEXT_PUBLIC_DEVNAGRI_SRC}
-        strategy="afterInteractive"
-        onLoad={() => {
-          window.Devnagri?.initializeTranslation({
-            apiKey: process.env.NEXT_PUBLIC_DEVNAGRI_KEY,
-            default_lang_code: 'en',
-          });
-        }}
-      />
+<Script
+  id="dota_js"
+  src="https://dns.devnagri.com/dota.js"
+  strategy="afterInteractive"
+  onLoad={() => {
+    window.Devnagri?.initializeTranslation({
+      apiKey: "devnagri_2bd707aeea0f11f1be8142010aa00fc7",
+      default_lang_code: "en",
+    });
+  }}
+/>
     </div>
   );
 }
