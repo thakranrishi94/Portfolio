@@ -752,6 +752,19 @@ export default function Home() {
             <p>&copy; {new Date().getFullYear()} Rishabh Rajput. All rights reserved.</p>
           </div>
         </div>
+          
+                                    <script type='text/javascript'
+                                    id="dota_js" src='https://dns.devnagri.com/dota.js'></script>
+                                    <script id="dota_init">
+                                         var devnagri =
+                                    Devnagri.initializeTranslation({
+                                          
+                                    apiKey: "devnagri_2bd707aeea0f11f1be8142010aa00fc7",
+                                          
+                                    default_lang_code: "en"
+                                        });
+                                    </script>
+                                
       </footer>
     </div>
   );
